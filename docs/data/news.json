@@ -1,65 +1,65 @@
 {
-  "checkedAt": "2026-11-28T22:52:11.427647+00:00",
+  "checkedAt": "2026-11-29T03:49:25.266450+00:00",
   "sources": [
     {
       "name": "BleepingComputer",
       "feedUrl": "https://www.bleepingcomputer.com/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:10.468324+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:24.246844+00:00"
     },
     {
       "name": "The Hacker News",
       "feedUrl": "https://feeds.feedburner.com/TheHackersNews",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:10.628113+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:24.427831+00:00"
     },
     {
       "name": "CISA KEV",
       "feedUrl": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:10.628151+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:24.618547+00:00"
     },
     {
       "name": "Krebs on Security",
       "feedUrl": "https://krebsonsecurity.com/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:10.628163+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:24.618578+00:00"
     },
     {
       "name": "SecurityWeek",
       "feedUrl": "https://www.securityweek.com/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:10.628173+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:24.618598+00:00"
     },
     {
       "name": "SANS Internet Storm Center",
       "feedUrl": "https://isc.sans.edu/rssfeed_full.xml",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:10.739514+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:24.618613+00:00"
     },
     {
       "name": "Unit 42",
       "feedUrl": "https://unit42.paloaltonetworks.com/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:10.739554+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:24.618629+00:00"
     },
     {
       "name": "Microsoft Security",
       "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:10.739574+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:24.626194+00:00"
     },
     {
       "name": "CERT-EU",
       "feedUrl": "https://cert.europa.eu/publications/security-advisories-rss",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:11.426852+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:25.265655+00:00"
     },
     {
       "name": "The Record",
       "feedUrl": "https://therecord.media/feed",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T22:52:11.426888+00:00"
+      "lastSuccessAt": "2026-11-29T03:49:25.265689+00:00"
     }
   ],
   "items": [
