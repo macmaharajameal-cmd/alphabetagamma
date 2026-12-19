@@ -1,68 +1,169 @@
 {
-  "checkedAt": "2026-12-19T14:22:29.598776+00:00",
+  "checkedAt": "2026-12-19T18:38:37.627701+00:00",
   "sources": [
     {
       "name": "BleepingComputer",
       "feedUrl": "https://www.bleepingcomputer.com/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:28.474459+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:32.775414+00:00"
     },
     {
       "name": "The Hacker News",
       "feedUrl": "https://feeds.feedburner.com/TheHackersNews",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:28.832345+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:32.966615+00:00"
     },
     {
       "name": "CISA KEV",
       "feedUrl": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:28.832407+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:32.966679+00:00"
     },
     {
       "name": "Krebs on Security",
       "feedUrl": "https://krebsonsecurity.com/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:28.832420+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:32.977710+00:00"
     },
     {
       "name": "SecurityWeek",
       "feedUrl": "https://www.securityweek.com/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:28.832434+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:32.977741+00:00"
     },
     {
       "name": "SANS Internet Storm Center",
       "feedUrl": "https://isc.sans.edu/rssfeed_full.xml",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:28.832447+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:33.110659+00:00"
     },
     {
       "name": "Unit 42",
       "feedUrl": "https://unit42.paloaltonetworks.com/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:28.832461+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:33.126739+00:00"
     },
     {
       "name": "Microsoft Security",
       "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:28.832473+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:33.373887+00:00"
     },
     {
       "name": "CERT-EU",
       "feedUrl": "https://cert.europa.eu/publications/security-advisories-rss",
-      "status": "ok",
+      "status": "unavailable",
       "lastSuccessAt": "2026-12-19T14:22:29.598257+00:00"
     },
     {
       "name": "The Record",
       "feedUrl": "https://therecord.media/feed",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T14:22:29.598292+00:00"
+      "lastSuccessAt": "2026-12-19T18:38:37.626909+00:00"
     }
   ],
   "items": [
+    {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "publishedAt": "2026-12-19T15:26:32+00:00",
+      "source": "BleepingComputer",
+      "incident": false,
+      "intel": {
+        "version": "rules-2",
+        "basis": "Headline and publisher RSS context",
+        "sectors": [],
+        "categories": [
+          {
+            "id": "cross-industry",
+            "label": "General / cross-industry",
+            "method": "general",
+            "confidence": "Industry not established",
+            "evidence": [],
+            "reason": "No specific industry is established. Review the affected technology for relevance across sectors."
+          }
+        ],
+        "environments": [
+          {
+            "id": "windows",
+            "label": "Windows",
+            "evidence": [
+              "PowerShell"
+            ],
+            "confidence": "Explicit term match"
+          },
+          {
+            "id": "web",
+            "label": "Web / SaaS applications",
+            "evidence": [
+              "GitHub"
+            ],
+            "confidence": "Explicit term match"
+          }
+        ],
+        "topics": [],
+        "regions": [],
+        "startupRelevant": true,
+        "startupReason": "Potential relevance to small teams using the mentioned cloud, application, payment, or identity systems. Company size is not established by the source.",
+        "hunts": [
+          {
+            "id": "powershell",
+            "title": "Suspicious PowerShell",
+            "requires": "Windows process events / Defender XDR; PowerShell logging"
+          }
+        ],
+        "scope": "Tags identify source wording; they do not establish victim industry, location, attribution, or impact."
+      }
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "publishedAt": "2026-12-19T15:17:34+00:00",
+      "source": "BleepingComputer",
+      "incident": true,
+      "intel": {
+        "version": "rules-2",
+        "basis": "Headline and publisher RSS context",
+        "sectors": [
+          {
+            "id": "retail",
+            "label": "Retail",
+            "evidence": [
+              "online store"
+            ],
+            "confidence": "Explicit term match"
+          }
+        ],
+        "categories": [
+          {
+            "id": "retail",
+            "label": "Retail",
+            "method": "keyword",
+            "confidence": "Source keyword match",
+            "evidence": [
+              "online store"
+            ],
+            "reason": "Industry wording matched in the available source context."
+          }
+        ],
+        "environments": [],
+        "topics": [
+          {
+            "id": "data",
+            "label": "Data exposure / theft",
+            "evidence": [
+              "breach"
+            ],
+            "confidence": "Explicit term match"
+          }
+        ],
+        "regions": [],
+        "startupRelevant": false,
+        "startupReason": "",
+        "hunts": [],
+        "scope": "Tags identify source wording; they do not establish victim industry, location, attribution, or impact."
+      }
+    },
     {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -16232,92 +16333,6 @@
           }
         ],
         "topics": [],
-        "regions": [],
-        "startupRelevant": false,
-        "startupReason": "",
-        "hunts": [],
-        "scope": "Tags identify source wording; they do not establish victim industry, location, attribution, or impact."
-      }
-    },
-    {
-      "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-      "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-      "publishedAt": "2026-12-09T09:11:10+00:00",
-      "source": "SecurityWeek",
-      "incident": false,
-      "intel": {
-        "version": "rules-2",
-        "basis": "Headline and publisher RSS context",
-        "sectors": [],
-        "categories": [
-          {
-            "id": "cross-industry",
-            "label": "General / cross-industry",
-            "method": "general",
-            "confidence": "Industry not established",
-            "evidence": [],
-            "reason": "No specific industry is established. Review the affected technology for relevance across sectors."
-          }
-        ],
-        "environments": [],
-        "topics": [
-          {
-            "id": "vulnerability",
-            "label": "Vulnerability / exploitation",
-            "evidence": [
-              "Vulnerabilities"
-            ],
-            "confidence": "Explicit term match"
-          }
-        ],
-        "regions": [],
-        "startupRelevant": false,
-        "startupReason": "",
-        "hunts": [],
-        "scope": "Tags identify source wording; they do not establish victim industry, location, attribution, or impact."
-      }
-    },
-    {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "publishedAt": "2026-12-09T09:00:37+00:00",
-      "source": "BleepingComputer",
-      "incident": false,
-      "intel": {
-        "version": "rules-2",
-        "basis": "Headline and publisher RSS context",
-        "sectors": [],
-        "categories": [
-          {
-            "id": "cross-industry",
-            "label": "General / cross-industry",
-            "method": "general",
-            "confidence": "Industry not established",
-            "evidence": [],
-            "reason": "No specific industry is established. Review the affected technology for relevance across sectors."
-          }
-        ],
-        "environments": [],
-        "topics": [
-          {
-            "id": "vulnerability",
-            "label": "Vulnerability / exploitation",
-            "evidence": [
-              "vulnerability",
-              "CVE-2026-142748",
-              "exploited"
-            ],
-            "confidence": "Explicit term match"
-          },
-          {
-            "id": "data",
-            "label": "Data exposure / theft",
-            "evidence": [
-              "breach"
-            ],
-            "confidence": "Explicit term match"
-          }
-        ],
         "regions": [],
         "startupRelevant": false,
         "startupReason": "",
